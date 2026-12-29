@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="experiment8.css">
+
+</head>
+<body>
+    <h2>student profile cards</h2>
+    <div class="container">
+        <div class="card">
+            <div class="avatar">RK</div>
+             <div class="name">sachin kumar</div>
+              <div class="detail">Btech</div>
+               <div class="detail">rollno</div>
+                <div class="detail">1st year</div>
+    </div>
+    <div class="card">
+<div class="avatar">PS</div>
+             <div class="name">prem sandilya</div>
+              <div class="detail">Btech</div>
+               <div class="detail">rollno</div>
+                <div class="detail">1st year</div>
+    </div>
+        <div class="card">
+<div class="avatar">VK</div>
+             <div class="name">vishal kumar</div>
+              <div class="detail">Btech</div>
+               <div class="detail">rollno</div>
+                <div class="detail">1st year</div>
+    </div>
+    
+</body>
+</html>
